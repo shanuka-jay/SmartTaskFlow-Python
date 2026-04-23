@@ -108,6 +108,7 @@ Live statistics including:
 
 ## 📂 Project Structure
 
+```bash
 SmartTaskFlow/
 │── main.py
 │── database.py
@@ -117,7 +118,7 @@ SmartTaskFlow/
 │── utils.py
 │── taskflow.db
 │── README.md
-
+```
 ## 🚀 Installation & Run
 
 ### Requirements
